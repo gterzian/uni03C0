@@ -23,7 +23,6 @@
 		19E2139F8693CC6AF6A854B8 /* GlassBackground.swift in Sources */ = {isa = PBXBuildFile; fileRef = B089FCB6451DFF1F62287220 /* GlassBackground.swift */; };
 		1B2BB078D1DA5E6585EACABC /* Subprocess in Frameworks */ = {isa = PBXBuildFile; productRef = C9BDD867655C0346B73998EC /* Subprocess */; };
 		209C005827CF797A446F2613 /* Subprocess in Frameworks */ = {isa = PBXBuildFile; productRef = D40D96B4CE99AE235C855F5B /* Subprocess */; };
-		214E100CA4A8BCFB72CBC627 /* ToolTimeoutSettingsTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 775B8E85860D4C107E3AA2F4 /* ToolTimeoutSettingsTests.swift */; };
 		23927DF318D4137B5BD0E255 /* CodeCopyButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = E61662AC0D12BB3365B05E59 /* CodeCopyButton.swift */; };
 		24AD162825765C1360323AE0 /* CodePaneContainer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDE9F3B8CAE1C1655984DD3 /* CodePaneContainer.swift */; };
 		272939C3CA2905A8E4ABB3A4 /* TranscriptEntry+Measurement.swift in Sources */ = {isa = PBXBuildFile; fileRef = C90C6750B4E23BD7F2B937A4 /* TranscriptEntry+Measurement.swift */; };
@@ -131,7 +130,6 @@
 		D5C3149DC58066F935E7102F /* HeightCache.swift in Sources */ = {isa = PBXBuildFile; fileRef = E966E7FF7EF7AE4CE1AD94A0 /* HeightCache.swift */; };
 		D63CCC5639841CF670508020 /* CodeCopyButtonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 358B0DF39A6770F58827945C /* CodeCopyButtonTests.swift */; };
 		D96910C060AF77159A51A656 /* SKILL.md in Resources */ = {isa = PBXBuildFile; fileRef = 7107284488CF5C34A4A8C415 /* SKILL.md */; };
-		DA0995FCB39E6BC54929045A /* ToolTimeoutSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29E4234C1C9768A44BBF59BE /* ToolTimeoutSettings.swift */; };
 		DFCDB8D9201CF0D880362530 /* StreamedPasteTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5E182EAE1794E2D31A0CE8E /* StreamedPasteTests.swift */; };
 		DFFE57A703200B10EE57F9FE /* DiffHighlightPlan.swift in Sources */ = {isa = PBXBuildFile; fileRef = FAF0A6DAF7B059D2D5C5006C /* DiffHighlightPlan.swift */; };
 		E1E704CAD87D4D01A72F4A89 /* DiffLoading.swift in Sources */ = {isa = PBXBuildFile; fileRef = D9F3C6A5785814142A50ED3F /* DiffLoading.swift */; };
@@ -264,7 +262,6 @@
 		22B4EE74B2D2D1EE59089DD3 /* MarkdownTextTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MarkdownTextTests.swift; sourceTree = "<group>"; };
 		25C0A6737FC3E69E4A2A53B5 /* SandboxPolicyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SandboxPolicyTests.swift; sourceTree = "<group>"; };
 		25E925CAA40AD3CFD6AA6D35 /* SessionToolbar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionToolbar.swift; sourceTree = "<group>"; };
-		29E4234C1C9768A44BBF59BE /* ToolTimeoutSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolTimeoutSettings.swift; sourceTree = "<group>"; };
 		2AF4D54F0E36E9C85B9A0290 /* FilePaneSearchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilePaneSearchTests.swift; sourceTree = "<group>"; };
 		2CF0F356B05CD7E3378E0DD8 /* RelativePath.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelativePath.swift; sourceTree = "<group>"; };
 		2EFA74AB2372DC3F18BD8868 /* TranscriptStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TranscriptStore.swift; sourceTree = "<group>"; };
@@ -295,7 +292,6 @@
 		7107284488CF5C34A4A8C415 /* SKILL.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = SKILL.md; sourceTree = "<group>"; };
 		752C0259CB9D30F6759E935F /* GitStatus.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GitStatus.swift; sourceTree = "<group>"; };
 		7675CA8B8AF58E9930D3AE44 /* SyntaxHighlighter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyntaxHighlighter.swift; sourceTree = "<group>"; };
-		775B8E85860D4C107E3AA2F4 /* ToolTimeoutSettingsTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ToolTimeoutSettingsTests.swift; sourceTree = "<group>"; };
 		7A33353D55A352F2559EFDBA /* RequestEncodingTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RequestEncodingTests.swift; sourceTree = "<group>"; };
 		7B2C623193B535DD2714FBDC /* SessionViewModelStub.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SessionViewModelStub.swift; sourceTree = "<group>"; };
 		7CB9E937F94CAD6D9F31D6D1 /* TextDiff.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TextDiff.swift; sourceTree = "<group>"; };
@@ -442,7 +438,6 @@
 				C711E590B1181A4E62F3E727 /* TestSupport.swift */,
 				1CF13D5F4168FEFAEC3BC714 /* TextDiffTests.swift */,
 				382EA95199A6AB2ACEFF09CB /* ToolCardExpansionTests.swift */,
-				775B8E85860D4C107E3AA2F4 /* ToolTimeoutSettingsTests.swift */,
 				906EF8A3EF4F553526B6E476 /* TranscriptCyclerTests.swift */,
 				172077ABDC48B8EB203CD688 /* TranscriptStoreEditToolTests.swift */,
 				81CF7561CE9F8864034D30A2 /* TranscriptStoreErrorTests.swift */,
@@ -629,7 +624,6 @@
 				D77184B66EEDA638FCF67B7C /* RPCEndpointSettings.swift */,
 				072C7C6CC5E84A3C7F592125 /* StreamedPaste.swift */,
 				7CB9E937F94CAD6D9F31D6D1 /* TextDiff.swift */,
-				29E4234C1C9768A44BBF59BE /* ToolTimeoutSettings.swift */,
 			);
 			path = Support;
 			sourceTree = "<group>";
@@ -939,7 +933,6 @@
 				6C4C16C0C073A234A7155696 /* TestSupport.swift in Sources */,
 				8740DB1AB166783BC83578BE /* TextDiffTests.swift in Sources */,
 				377B63879619BEE7C5FB74D5 /* ToolCardExpansionTests.swift in Sources */,
-				214E100CA4A8BCFB72CBC627 /* ToolTimeoutSettingsTests.swift in Sources */,
 				46852595A6753F01420E888C /* TranscriptCyclerTests.swift in Sources */,
 				E742424526B8EF7BB0E36F1B /* TranscriptStoreEditToolTests.swift in Sources */,
 				9987C6BF3BC795FEA682EA95 /* TranscriptStoreErrorTests.swift in Sources */,
@@ -997,7 +990,6 @@
 				16821FCBA1AF85D5B066C856 /* StreamingRefreshGate.swift in Sources */,
 				4C0ED36EB31980ECDCFCF372 /* TextDiff.swift in Sources */,
 				C2CA21B73BB4C2548532AFD5 /* ToolCardExpansion.swift in Sources */,
-				DA0995FCB39E6BC54929045A /* ToolTimeoutSettings.swift in Sources */,
 				4B88D01E917601272FF728C2 /* TranscriptCycler.swift in Sources */,
 				522B4C23119920A4724AF83D /* TranscriptEntry.swift in Sources */,
 				D57F50F15E26B40B85EAD58F /* TranscriptStore.swift in Sources */,
